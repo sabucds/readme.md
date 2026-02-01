@@ -1,6 +1,7 @@
 # Hi, I'm Sabrina 🎀  
 
-✨ Tech lead, Full-Stack Developer focused on Backend and system design | 4+ years crafting coquette web experiences
+✨ Tech lead at Avila Tek | Full-Stack Developer focused on Backend and system design | 4+ years crafting coquette web experiences
+
 
 <div align="center">
   <img src="media/cat.jpeg" alt="Me" width="400" />
