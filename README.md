@@ -1,17 +1,17 @@
 # Hi, I'm Sabrina 🎀  
 
-✨ Fullstack Developer | 3+ years crafting coquette web experiences
+✨ Tech lead, Full-Stack Developer focused on Backend and system design | 4+ years crafting coquette web experiences
 
-<p align="center">
+<div align="center">
   <img src="media/cat.jpeg" alt="Me" width="400" />
   <p align="center">Me during code reviews</p>
-</p>
+</div>
 
 ---
 
 ## 🚀 Tech Stack
 Yes, those are AI generated
-<p align="center">
+<div align="center">
   <a href="https://www.typescriptlang.org/">
     <img src="media/logos/typescript.webp" alt="TypeScript" width="60" height="60"/>
   </a>
@@ -54,13 +54,13 @@ Yes, those are AI generated
   <a href="https://kafka.apache.org/">
     <img src="media/logos/kafka.webp" alt="Kafka" width="60" height="60"/>
   </a>
-</p>
+</div>
 
 ---
 
 ## 📊 Stats & Activity
 
-<p align="center">
+<div align="center">
 
 <a href="https://my-stats-pi-ashen.vercel.app/api/top-langs/?username=sabucds&layout=compact&bg_color=fffafc&title_color=ffb6c1&text_color=555&icon_color=aee8fc&border_color=e6e6fa">
   <img height=200 align="center" src="https://my-stats-pi-ashen.vercel.app/api/top-langs/?username=sabucds&layout=compact&bg_color=fffafc&title_color=ffb6c1&text_color=555&icon_color=aee8fc&border_color=e6e6fa" />
@@ -73,13 +73,13 @@ Yes, those are AI generated
 <a href="https://my-stats-pi-ashen.vercel.app/api/wakatime/?username=@sabucds&layout=compact&bg_color=fffafc&title_color=ffb6c1&text_color=555&icon_color=aee8fc&border_color=e6e6fa">
   <img height=200 align="center" src="https://my-stats-pi-ashen.vercel.app/api/wakatime/?username=@sabucds&layout=compact&bg_color=fffafc&title_color=ffb6c1&text_color=555&icon_color=aee8fc&border_color=e6e6fa" />
 </a>
-</p>
+</div>
 
 ---
 
 ## 💕 Currently Loving
 - 🧪 TDD
-- 📚 Learning more about system design and software architectures
+- 📚 System design and architectures
 - 🧶 Crochet stuffed animals 
 
 ---
