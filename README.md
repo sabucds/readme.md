@@ -78,13 +78,6 @@ Yes, those are AI generated
 
 ---
 
-## 💕 Currently Loving
-- 🧪 TDD
-- 📚 System design and architectures
-- 🧶 Crochet stuffed animals 
-
----
-
 ## 💌 Let’s Connect
 <a href="https://www.linkedin.com/in/sabrina-correia-b199b1229">
   <img src="media/logos/linkedin.webp" alt="LinkedinProfile" width="60" height="60"/>
